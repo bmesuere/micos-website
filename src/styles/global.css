@@ -66,9 +66,33 @@
 		}
 	}
 
-	/* The page header is see-through until you scroll */
+	/* On wide screens, the page header turns from see-through to white over the first 200px of scrolling. */
 	.site-header {
-		transition: background-color 0.2s ease-in;
+		@supports (animation-timeline: scroll()) and (animation-range: 0% 100%) {
+			@variant lg {
+				/* Not the "animation" shorthand: the build would merge the timeline into it, which browsers reject. */
+				animation-name: header-scroll;
+				animation-timing-function: linear;
+				animation-fill-mode: both;
+				animation-timeline: scroll(block root);
+				animation-range: 0 200px;
+			}
+		}
+
+		/* Other browsers: Header.astro sets data-scrolled, which switches the colours. */
+		@supports not ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+			transition:
+				background-color 0.3s ease-in-out,
+				color 0.3s ease-in-out;
+		}
+	}
+
+	/* The text changes in just 12px, where both colours are readable: halfway, it is as grey as the bar. */
+	@keyframes header-scroll {
+		0% { background-color: rgb(0 0 0 / 0.4); color: var(--color-white); }
+		27% { color: var(--color-white); }
+		33% { color: var(--color-gray-900); }
+		100% { background-color: var(--color-white); color: var(--color-gray-900); }
 	}
 
 	/* Mobile: a panel below the bar. From lg up: links in the bar. */

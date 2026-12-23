@@ -81,10 +81,13 @@ const links = [
 </header>
 
 <script>
-	const header = document.querySelector<HTMLElement>(".site-header")!;
-	const update = () => header.toggleAttribute("data-scrolled", window.scrollY > 0);
-	window.addEventListener("scroll", update, { passive: true });
-	update();
+	// Only for browsers without scroll-driven animations; see .site-header in global.css.
+	if (!CSS.supports("(animation-timeline: scroll()) and (animation-range: 0% 100%)")) {
+		const header = document.querySelector<HTMLElement>(".site-header")!;
+		const update = () => header.toggleAttribute("data-scrolled", window.scrollY > 0);
+		window.addEventListener("scroll", update, { passive: true });
+		update();
+	}
 
 	// Remember the chosen language for the next visit to micos.ugent.be.
 	for (const link of document.querySelectorAll<HTMLElement>("[data-language]")) {
