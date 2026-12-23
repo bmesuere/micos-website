@@ -1,0 +1,218 @@
+{
+  "general": {
+    "months": {
+      "jan": "Januari",
+      "feb": "Februari",
+      "mar": "Maart",
+      "apr": "April",
+      "may": "Mei",
+      "jun": "Juni",
+      "jul": "Juli",
+      "aug": "Augustus",
+      "sep": "September",
+      "oct": "Oktober",
+      "nov": "November",
+      "dec": "December"
+    },
+    "menu": "Menu",
+    "language": "Taal",
+    "notFound": "Pagina niet gevonden"
+  },
+  "navigation": {
+    "project": "Project",
+    "blogOverview": "Blog",
+    "aboutUs": "Team"
+  },
+  "footer": {
+    "newsletter": {
+      "signup": "Meld je aan voor onze nieuwsbrief",
+      "button": "Aanmelden",
+      "placeholder": "Geef een correct emailadres in...",
+      "mailButton": "Mail ons om in te schrijven",
+      "mailSubject": "Inschrijven nieuwsbrief MiCoS"
+    }
+  },
+  "pages": {
+    "home": {
+      "headerTitle": {
+        "part1": "Een gezonde bodem",
+        "part2": "een gezonde plant, ...",
+        "part3": "met een vleugje plastic?"
+      },
+      "seoTitle": "Home",
+      "seoDescription": "Ontdek het MiCoS onderzoek naar microplastic in 240 landbouwgronden in de Benelux. We bestuderen de concentratie en soorten (micro)plastic polymeren en de impact op bodem- en plantgezondheid.",
+      "signup": "Bekijk het project!",
+      "projects": {
+        "title": "Het project",
+        "steps": {
+          "step1": {
+            "title": "Visie",
+            "text": "Een gezonde bodem, een gezonde plant. Samen met de sector, streven we binnen ons onderzoeksteam naar een duurzame en gezonde landbouw."
+          },
+          "step2": {
+            "title": "Problematiek",
+            "text": "Binnen het project onderzoeken we daarom óf en in welke mate microplastics in de bodem aanwezig zijn en of microplastics gevolgen hebben voor de bodem- en plantengezondheid."
+          },
+          "step3": {
+            "title": "Oplossing",
+            "text": "Daarnaast kijken we of onze landbouwbodems de oplossing bevatten die we zoeken: plastic-degraderende bacteriën of schimmels, die ingezet worden om (micro)plastics af te breken."
+          }
+        },
+        "cta": {
+          "text": "Is jouw interesse gewekt?",
+          "button": "Bekijk wat MiCoS precies doet!"
+        }
+      },
+      "aboutUs": {
+        "title": "Over ons",
+        "subtitle": "Het project MiCoS kadert zich binnen het Micro2Soil lab van Prof. Caroline De Tender, deel van het laboratorium van Microbiologie aan de Universiteit Gent. Ons onderzoek focust zich op de microbiële diversiteit in de bodem en hoe deze beïnvloed wordt door bodembewerkingen en omgevingsstress, waaronder microplastics",
+        "team": {
+          "title": "Het MiCoS Team",
+          "cta": "Meer info",
+          "caroline": {
+            "name": "Prof. Caroline De Tender",
+            "profession": "Bio-ingenieur en biotechnoloog",
+            "description": "Mijn expertise in microplastic onderzoek op zee die ik tijdens mijn doctoraat opbouwde, combineer ik als hoofd van dit project met mijn ervaring als biotechnoloog werkende op micro-organismen in de bodem en op de plant."
+          },
+          "lisa": {
+            "name": "Dr. Lisa Joos",
+            "profession": "Bioloog en biotechnoloog",
+            "description": "Met mijn doctoraat op zak over bodemgezondheid en microbieel leven, ben ik diep gefascineerd geraakt door de verborgen complexiteit onder onze voeten. Als postdoc op het MiCoS project streef ik er dan ook naar om deze complexiteit verder uit te spitten, maar deze keer met een vleugje plastic."
+          },
+          "benthe": {
+            "name": "Msc. Benthe Van Buyten",
+            "profession": " Biochemicus en biotechnoloog",
+            "description": "Als recent afgestudeerde met een masterdiploma in de biochemie en biotechnologie, heb ik een fascinatie voor microbiologie ontwikkeld en wil ik me verder verdiepen in het microbiële leven. Als doctoraatstudent op het MiCoS project wil ik me dan ook verdiepen in het microbiële leven van bodems en plastic."
+          },
+          "jozefien": {
+            "name": "Msc. Jozefien Demeulenaere",
+            "profession": " Biochemicus en biotechnoloog",
+            "description": "Als master in de biochemie en biotechnologie ontwikkelde ik een passie voor bodemcomplexiteit en plantgezondheid. In het MiCoS-project verdiep ik me als doctoraatsstudent in de impact van microplasticvervuiling op bodem- en plantgezondheid, en ga ik op zoek naar plastic afbrekende micro-organismen."
+          },
+          "yade": {
+            "name": "Msc. Yade De Maesschalck",
+            "profession": "Biochemicus en biotechnoloog",
+            "description": "Ik ben vooral geïnteresseerd in de manier waarop micro-organismen kunnen bijdragen aan oplossingen voor maatschappelijke problemen. Als doctoraatsstudent binnen het MiCoS-project zal ik mij richten op het identificeren van micro-organismen en enzymen die betrokken zijn bij afbraak van plastics."
+          }
+        }
+      },
+      "funding": {
+        "title": "Funding",
+        "subtitle": "Dit project wordt gefinancierd door de Europese Unie (ERC, MiCoS, 101075944). De gegeven opinies zijn echter uitsluitend van de auteur(s) en reflecteren niet noodzakelijkerwijs deze van de Europese Unie of het agentschap “European Research Council”. Noch de Europese Unie of de autoriteit die de financiering heeft toegewezen kan verantwoordelijk gehouden worden voor uitspraken gerelateerd aan het project."
+      }
+    },
+    "project": {
+      "seoTitle": "Project",
+      "seoDescription": "Ontdek het MiCoS onderzoek naar microplastic in 240 landbouwgronden in de Benelux. We bestuderen de concentratie en soorten (micro)plastic polymeren en de impact op bodem- en plantgezondheid.",
+      "title": "Het onderzoek",
+      "content": {
+        "introduction": {
+          "title": "<strong>Project MiCoS</strong>",
+          "text": {
+            "paragraph1": "Een gezonde bodem en een gezonde plant, dat is waar we binnen het onderzoeksteam Micro2Soil naar streven. Echter, verstoringen, ziekten en plagen zorgen dat dit evenwicht steeds zoekraakt. En hoe zit het met een veel recenter vraagstuk, namelijk de aanwezigheid van (micro)plastics in het milieu?",
+            "paragraph2": "Binnen het MiCoS project onderzoeken we daarom óf en in welke mate microplastics in de bodem aanwezig zijn en of microplastics gevolgen hebben voor het bodemleven en de plantenontwikkeling. Daarnaast kijken we of onze landbouwbodems de oplossing bevatten die we zoeken: plastic-degraderende bacteriën of schimmels, die ingezet kunnen worden om (micro)plastics af te breken. "
+          }
+        },
+        "soil": {
+          "title": "<strong>Een gezonde bodem, een gezonde plant</strong>",
+          "text": {
+            "paragraph1": "Een gezonde bodem vormt de basis waarop gewassen groeien. Het is dus geen toeval dat de groei van gewassen en plantengezondheid samengaat met de gezondheid van de onderliggende bodem. De bodem biedt niet alleen fysieke ondersteuning voor plantenwortels, maar is ook de rechtstreekse leverancier van water en nutriënten aan de plant en vormt onder andere door de aanwezigheid van goede micro-organismen een eerste barrière tegen ziekten en plagen.",
+            "paragraph2": "De complexe samenwerking van micro-organismen, mineralen en organisch materiaal zorgen ervoor dat de bodem bekend staat als een complex ecosysteem, waarvan de groei van planten één van de diensten is die de bodem levert. "
+          }
+        },
+        "plastics": {
+          "postive": {
+            "title": "<h3><strong>De veelzijdigheid van plastic…</strong></h3>",
+            "text": {
+              "paragraph1": "Plastic is niet meer weg te denken uit onze maatschappij Het is sterk, duurzaam, goedkoop en kent daardoor duizenden toepassingen.",
+              "paragraph2": "Zonder plastic zou de moderne landbouw, geneeskunde én ook wetenschappelijk onderzoek nooit zo ver staan. Bovendien kunnen we dankzij plastic ons voedsel langer BEWAREN en zijn we in staat om onze woningen energiezuiniger te maken."
+            }
+          },
+          "negative": {
+            "title": "<h3><strong>…heeft echter ook gevolgen</strong></h3>",
+            "text": {
+              "paragraph1": "Niet het veelvuldige gebruik, maar vooral het misbruik van plastic heeft gevolgen. Mensen springen onzorgvuldig om met deze goedkope grondstof, waardoor het in grote aantallen in het milieu terecht komt. Door factoren zoals UV-licht en regen, breken deze grote stukken plastic af tot kleine fragmenten die we uiteindelijk niet meer met het blote oog kunnen waarnemen, de zogenaamde microplastics. Omdat ze zo klein zijn, is het ook moeilijk te voorspellen wat hun gevolgen zijn op het milieu, de planten, dieren en uiteindelijk de mens.",
+              "paragraph2": "Het onderzoek naar de gevolgen staat nog in zijn kinderschoenen en omvat voornamelijk nog veel hypotheses. Eén van de doelen van dit project is dan ook om de aandacht te richten op het effect van microplastics op bodemgezondheid en de plantengroei."
+            }
+          }
+        },
+        "solution": {
+          "title": "<strong>Microorganismen als reddende engel?</strong>",
+          "text": {
+            "paragraph1": "Microorganismen worden al veelvuldig toegepast voor bioremediatie, het via een natuurlijke weg opruimen van verontreiniging. Één van de gekendste voorbeelden is het toepassen van bacteriën om te helpen om olieverontreinigingen en schadelijke stoffen op zee op te ruimen.  Het idee dat microorganismen dus kunnen helpen om plastic verontreiniging tegen te gaan is niet nieuw. Er zijn reeds bacteriën gevonden die plastic kunnen afbreken. Echter zijn deze vaak gericht op minder vaak voorkomende soorten plastics óf zijn ze niet efficiënt (e.g. het duurt zeer lang voor ze daadwerkelijk deplastic helemaal hebben afgebroken).",
+            "paragraph2": "Door de combinatie van een grote screeningscampagne in de Benelux (240 gronden) en recente technologie (DNA stable isotope probing in combinatie met sequeneringstechnieken) zal binnen het MiCoS project gericht gezocht worden naar efficiënte plastic degradeerders."
+          }
+        }
+      }
+    },
+    "blog": {
+      "overview": {
+        "seoTitle": "MiCoS Blog",
+        "seoDescription": "Lees onze verhalen over microplastics",
+        "cards": {
+          "estimation": "Min om te lezen",
+          "new": "Nieuwe post"
+        },
+        "blog": "Blog",
+        "newsletter": "Nieuwsbrief",
+        "movie": "Filmpje",
+        "publication": "Publicatie",
+        "presentation": "Presentatie",
+        "documentation": "Documentatie",
+        "press": "In de media",
+        "nothingfound": "Woops, het lijkt erop dat er niets is gevonden...  :(",
+        "searchbar": {
+          "placeholder": "Zoek blog posts en nieuwsbrieven"
+        },
+        "poster": "Poster"
+      }
+    },
+    "aboutUs": {
+      "seoTitle": "Team",
+      "seoDescription": "Ontmoet het MiCoS team",
+      "caroline": {
+        "name": "<strong>Prof. Caroline De Tender</strong>",
+        "profession": "<em>Bio-ingenieur en biotechnoloog</em>",
+        "description": {
+          "paragraph1": "AIs kleindochter uit een boerenfamilie ligt de gezondheid van landbouwbodems en de gewassen die erop groeien me nauw aan het hart. Ze zijn de basis voor mijn studie tot bio-ingenieur, mijn verdere carrière als onderzoeker en voor het schrijven van het project MiCoS. Mijn expertise in microplastic onderzoek op zee die ik tijdens mijn doctoraat opbouwde, combineer ik als hoofd van dit project met mijn ervaring als biotechnoloog werkende op micro-organismen in de bodem en op de plant.",
+          "paragraph2": "Dit project is voor mij niet alleen de start van mijn onderzoeksgroep, maar zet ook het onderzoek naar microplastics op het land letterlijk en figuurlijk op de kaart, mogelijk gemaakt door de samenwerking van mijn onderzoeksgroep binnen de Universiteit Gent met het Instituut voor Landbouw, Visserij- en Voedingsonderzoek (ILVO). Mijn doel is daarbij om uiteindelijk de instroom van microplastics in het milieu te verminderen, door te informeren enerzijds en anderzijds actief op zoek te gaan naar plastic-degraderende micro-organismen."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/caroline-de-tender-83a06861/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Meer info</a>"
+      },
+      "lisa": {
+        "name": "<strong>Dr. Lisa Joos</strong>",
+        "profession": "<em>Bioloog en biotechnoloog</em>",
+        "description": {
+          "paragraph1": "Met een doctoraat op zak, waarin ik diepgaand onderzoek heb gedaan naar bodemgezondheid en bodemmicro-organismen in landbouwbodems, ben ik gepassioneerd geraakt door de verborgen complexiteit onder onze voeten.",
+          "paragraph2": "Als postdoc op het MiCoS project streef ik er dan ook naar om deze complexiteit verder uit te spitten, maar deze keer vanuit een microplastic oogpunt. Mijn grondige ervaring stelt me in staat om met een wetenschappelijke achtergrond, praktische veld- en laboexpertise en wetenschapscommunicatie bij te dragen tot dit project. Samen met de rest van het MiCoS team, zorgen gaan we ervoor zorgen dat we betere inzichten krijgen in de microplastic aanwezigheid in onze landbouwbodems."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/lisa-joos-30102020/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Meer info</a>"
+      },
+      "benthe": {
+        "name": "<strong>Msc. Benthe Van Buyten</strong>",
+        "profession": "<em>Biochemicus en biotechnoloog</em>",
+        "description": {
+          "paragraph1": "Als recent afgestudeerde met een masterdiploma in de biochemie en biotechnologie, heb ik een fascinatie voor microbiologie ontwikkeld en wil ik me verder verdiepen in het microbiële leven. Projecten met een combinatie van wetenschap en maatschappelijke relevantie hadden mijn interesse doorheen mijn studie.",
+          "paragraph2": "Het MiCoS project combineert deze twee: microbiologie en maatschappijgericht! Als doctoraatstudent op het MiCoS project wil ik me dan ook verdiepen in het microbiële leven van bodems en plastic. Ook zal ik bijdragen aan de ontwikkeling van een extractie methode van plastic uit de bodem. Ik kijk ernaar uit om deel uit te maken van dit team en een positieve impact te hebben op plasticvervuiling in de landbouwbodems."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/benthe-van-buyten-443a5026b/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Meer info</a>"
+      },
+      "jozefien": {
+        "name": "<strong>Msc. Jozefien Demeulenaere</strong>",
+        "profession": "<em>Biochemicus en biotechnoloog</em>",
+        "description": {
+          "paragraph1": "Tijdens mijn master in biochemie en biotechnologie heb ik een diepe interesse ontwikkeld in de complexiteit van bodems en hun cruciale rol in de gezondheid van planten. Mijn masterthesis bood mij de mogelijkheid om uit de eerste hand te ervaren hoe wetenschappelijk onderzoek kan bijdragen tot een duurzamere landbouw. Dit heeft mijn motivatie versterkt om verder bij te dragen aan onderzoek met een maatschappelijke impact, wat mij uiteindelijk naar het MiCoS-project heeft geleid.",
+          "paragraph2": "In het MiCoS-project kan ik mijn passie voor planten en microorganismen combineren met onderzoek dat maatschappelijk relevant is, dit keer met een focus op microplastics. Als doctoraatsstudent binnen dit project zal ik me richten op de effecten van microplasticvervuiling op bodem- en plantgezondheid, en op zoek gaan naar micro-organismen die in staat zijn plastic af te breken."
+        }
+      },
+      "yade": {
+        "name": "<strong>Msc. Yade De Maesschalck</strong>",
+        "profession": "<em>Biochemicus en biotechnoloog</em>",
+        "description": {
+          "paragraph1": "Tijdens mijn opleiding Biochemie en Biotechnologie aan de Universiteit Gent groeide mijn interesse in microbiologie en de enorme diversiteit aan micro-organismen. Ik ben vooral geïnteresseerd in de manier waarop micro-organismen kunnen bijdragen aan oplossingen voor maatschappelijke problemen.",
+          "paragraph2": "Het MiCoS-project biedt mij de kans om deze interesses te combineren in onderzoek naar plasticafbraak door micro-organismen. Als doctoraatsstudent zal ik mij richten op het identificeren van micro-organismen en enzymen die betrokken zijn bij afbraak van plastics, met als doel beter te begrijpen hoe plasticvervuiling biologisch kan worden aangepakt."
+        }
+      }
+    }
+  }
+}

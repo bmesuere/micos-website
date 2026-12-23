@@ -1,0 +1,15 @@
+---
+interface Props {
+	class?: string;
+	contentClass?: string;
+	padding?: string;
+}
+
+const { class: className, contentClass, padding = "px-6 py-8 md:px-9 md:py-9 xl:p-14" } = Astro.props;
+---
+
+<div class:list={["relative w-full overflow-hidden", className]}>
+	<div class:list={["relative z-[3] flex h-full w-full flex-col", padding, contentClass]}>
+		<slot />
+	</div>
+</div>

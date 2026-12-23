@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Poppins", sans-serif;
+	--color-text: #434135;
+	--color-accent: #e7653c;
+	--color-accent-dark: #cc604a;
+	--color-leaf: #52765a;
+}
+
+@layer base {
+	body {
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	h1, h2, h3, h4, h5, h6, p {
+		color: var(--color-text);
+	}
+
+	h1 { @apply text-4xl lg:text-5xl; }
+	h2 { @apply text-2xl lg:text-3xl; }
+	h3 { @apply text-xl lg:text-2xl; }
+	h4 { @apply text-lg lg:text-xl; }
+
+	button:not(:disabled) { cursor: pointer; }
+	::placeholder { color: var(--color-gray-400); }
+
+	:focus-visible {
+		outline: 2px solid var(--color-accent);
+		outline-offset: 2px;
+	}
+}
+
+@layer components {
+	/* The Markdown content of a post */
+	.post {
+		h1 { @apply py-4 text-3xl font-bold lg:text-4xl xl:text-5xl; }
+		h2 { @apply py-3 text-2xl font-semibold lg:text-3xl xl:text-4xl; }
+		h3 { @apply border-b border-gray-400 py-2 text-lg text-gray-600 xl:text-2xl; }
+		p { @apply py-3; }
+		a { @apply text-accent underline; }
+		ol { @apply m-3 ml-5 list-decimal; }
+		ul { @apply m-3 ml-5 list-disc; }
+		li { @apply py-0.5 pl-1; }
+		hr { @apply w-full border-t-0 border-b-2 border-gray-500/20 py-2; }
+		pre { @apply w-full overflow-x-auto bg-gray-100 px-5 py-2; }
+		blockquote { @apply my-2 rounded-l-3xl border-l-4 border-leaf/40 bg-gray-50 py-2 pl-7; }
+
+		.table { @apply overflow-x-auto py-5; }
+		thead { @apply border-b border-gray-500; }
+		tbody { @apply bg-gray-200; }
+		th { @apply px-5; }
+		tr { @apply border-b border-gray-400; }
+		td { @apply p-2; }
+
+		img[align="left"] { @apply float-left py-3 pr-5; }
+		img[align="right"] { @apply float-right py-3 pl-5; }
+		.video { @apply mx-auto my-5 aspect-video w-full max-w-2xl; }
+		.pdf { @apply h-[600px] w-full; }
+
+		&::after {
+			content: "";
+			display: block;
+			clear: both;
+		}
+	}
+
+	/* The page header is see-through until you scroll */
+	.site-header {
+		transition: background-color 0.2s ease-in;
+	}
+
+	/* Mobile: a panel below the bar. From lg up: links in the bar. */
+	.site-menu {
+		@apply fixed inset-x-0 top-20 bottom-auto m-0 max-h-[calc(100svh-5rem)] w-full max-w-none overflow-y-auto border-b border-gray-200 bg-white px-3 py-4;
+
+		@variant lg {
+			@apply static flex w-auto items-center overflow-visible border-0 bg-transparent p-0 text-inherit;
+		}
+	}
+
+	.language-menu {
+		@apply fixed inset-auto m-0 min-w-16 divide-y divide-gray-100 rounded-lg bg-white shadow-sm;
+		/* For browsers without anchor positioning */
+		top: 4.5rem;
+		right: 1rem;
+
+		@supports (position-area: block-end) {
+			top: auto;
+			right: auto;
+			position-area: block-end;
+		}
+	}
+}

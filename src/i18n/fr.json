@@ -1,0 +1,218 @@
+{
+  "general": {
+    "months": {
+      "jan": "Janvier",
+      "feb": "Février",
+      "mar": "Mars",
+      "apr": "April",
+      "may": "Mai",
+      "jun": "June",
+      "jul": "July",
+      "aug": "Août",
+      "sep": "Septembre",
+      "oct": "Octobre",
+      "nov": "Novembre",
+      "dec": "Décembre"
+    },
+    "menu": "Menu",
+    "language": "Langue",
+    "notFound": "Page introuvable"
+  },
+  "navigation": {
+    "project": "Project",
+    "blogOverview": "Blog",
+    "aboutUs": "Team"
+  },
+  "footer": {
+    "newsletter": {
+      "signup": "S'abonner à notre lettre d'information",
+      "button": "Abonner",
+      "placeholder": "Veuillez saisir une adresse e-mail correcte...",
+      "mailButton": "Inscrivez-vous par e-mail",
+      "mailSubject": "Inscription à la newsletter MiCoS"
+    }
+  },
+  "pages": {
+    "home": {
+      "headerTitle": {
+        "part1": "Un sol sain",
+        "part2": "une plante saine, ...",
+        "part3": "avec un peu de plastique?"
+      },
+      "seoTitle": "Home",
+      "seoDescription": "Découvrez l'étude MiCoS sur les microplastiques dans 240 sols agricoles en Benelux. Nous examinons la concentration et les types de polymères (micro)plastiques ainsi que leur impact sur la santé du sol et des plantes.",
+      "signup": "Voir le projet!",
+      "projects": {
+        "title": "Le projet",
+        "steps": {
+          "step1": {
+            "title": "La Vision",
+            "text": "Un sol sain, une plante saine. En collaboration avec le secteur, notre équipe de recherche s'efforce de mettre en place une agriculture durable et saine."
+          },
+          "step2": {
+            "title": "Le Problème",
+            "text": "Dans le cadre de ce projet, nous étudions donc si et dans quelle mesure les microplastiques sont présents dans le sol et s'ils affectent la santé du sol et des plantes."
+          },
+          "step3": {
+            "title": "La Solution",
+            "text": "Nous cherchons également à savoir si nos sols agricoles contiennent la solution que nous recherchons : des bactéries ou des champignons dégradant les plastiques, qui sont utilisés pour décomposer les (micro)plastiques."
+          }
+        },
+        "cta": {
+          "text": "Votre intérêt est éveillé?",
+          "button": "Jetez un coup d'œil à ce que nous faisons!"
+        }
+      },
+      "aboutUs": {
+        "title": "À propos de nous",
+        "subtitle": "Le projet MiCoS s'inscrit dans le cadre du laboratoire Micro2Soil du professeur Caroline De Tender, qui fait partie du Laboratoire de microbiologie de l'Université de Gand. Nos recherches portent sur la diversité microbienne dans le sol et sur la manière dont elle est affectée par la culture du sol et le stress environnemental, y compris les microplastiques.",
+        "team": {
+          "title": "L'Équipe de MiCoS",
+          "cta": "Plus d'informations",
+          "caroline": {
+            "name": "Prof. Caroline De Tender",
+            "profession": "Bioingénieur et biotechnologue",
+            "description": "En tant que responsable de ce projet, je combine mon expertise en matière de recherche sur les microplastiques marins, acquise au cours de mon doctorat, avec mon expérience en tant que biotechnologue travaillant sur les micro-organismes dans le sol et les plantes."
+          },
+          "lisa": {
+            "name": "Dr. Lisa Joos",
+            "profession": "Biologiste et biotechnologue",
+            "description": "Avec mon doctorat en poche, sur la santé des sols et la vie microbienne, je suis devenue profondément fascinée par la complexité cachée sous nos pieds. En tant que post-doctorante dans le cadre du projet MiCoS, j'ai l'intention d'explorer davantage cette complexité, mais cette fois-ci avec une touche de plastique."
+          },
+          "benthe": {
+            "name": "Msc. Benthe Van Buyten",
+            "profession": "Biochimiste et biotechnologue",
+            "description": "En tant que récemment diplômée avec un master en biochimie et biotechnologie, j'ai développé une fascination pour la microbiologie et je souhaite approfondir mes connaissances sur la vie microbienne. En tant qu'étudiante en doctorat dans le cadre du projet MiCoS, je veux me plonger dans le monde microbien des sols et du plastique."
+          },
+          "jozefien": {
+            "name": "Msc. Jozefien Demeulenaere",
+            "profession": "Biochimiste et biotechnologue",
+            "description": "En tant que titulaire d'un master en biochimie et biotechnologie, j'ai développé une passion pour la complexité des sols et la santé des plantes. Dans le cadre du projet MiCoS, je vais approfondir, en tant que doctorant, l'impact de la pollution par les microplastiques sur la santé des sols et des plantes, et je rechercherai des micro-organismes capables de dégrader les plastiques."
+          },
+          "yade": {
+            "name": "Msc. Yade De Maesschalck",
+            "profession": "Biochimiste et biotechnologue",
+            "description": "Je m'intéresse tout particulièrement à la manière dont les micro-organismes peuvent contribuer à apporter des solutions aux problèmes de société. En tant que doctorante au sein du projet MiCoS, je me consacrerai à l'identification des micro-organismes et des enzymes impliqués dans la dégradation des plastiques."
+          }
+        }
+      },
+      "funding": {
+        "title": "Financement",
+        "subtitle": "Ce projet est financé par l'Union européenne (ERC, MiCoS, 101075944). Cependant, les opinions exprimées sont uniquement celles des auteurs et ne reflètent pas nécessairement celles de l'Union européenne ou de l'agence “European Research Council”. Ni l'Union européenne ni l'autorité qui a alloué le financement ne peuvent être tenues pour responsables des déclarations relatives au projet."
+      }
+    },
+    "project": {
+      "seoTitle": "Project",
+      "seoDescription": "Découvrez l'étude MiCoS sur les microplastiques dans 240 sols agricoles en Benelux. Nous examinons la concentration et les types de polymères (micro)plastiques ainsi que leur impact sur la santé du sol et des plantes.",
+      "title": "La recherche",
+      "content": {
+        "introduction": {
+          "title": "<strong>Projet MiCoS</strong>",
+          "text": {
+            "paragraph1": "Un sol sain et une plante saine, c’est ce que nous visons au sein de l’équipe de recherche Micro2Soil. Cependant, les perturbations, les maladies et les ravageurs entraînent une perte constante de cet équilibre. Et qu’en est-il d’un problème beaucoup plus récent, à savoir la présence de (micro)plastiques dans l’environnement ?",
+            "paragraph2": "Dans le cadre du projet MiCoS, nous étudions donc si et dans quelle mesure les micro plastiques sont présents dans le sol et si les micro plastiques ont des conséquences sur la vie du sol et le développement des plantes. De plus, nous vérifions si nos sols agricoles contiennent la solution que nous recherchons: des bactéries ou des champignons dégradant le plastique, qui peuvent être utilisés pour décomposer les (micro) plastiques. "
+          }
+        },
+        "soil": {
+          "title": "<strong>Un sol sain, une plante saine</strong>",
+          "text": {
+            "paragraph1": "Un sol sain constitue la base sur laquelle les cultures poussent. Ce n’est donc pas un hasard si la croissance des cultures et la santé des plantes vont de pair avec la santé du sol sous-jacent. Le sol fournit non seulement un soutien physique aux racines des plantes, mais est également le fournisseur direct d’eau et de nutriments à la plante et, entre autres, la présence de bons micro-organismes constitue une première barrière contre les maladies et les ravageurs.",
+            "paragraph2": "La coopération complexe des micro-organismes, des minéraux et de la matière organique garantit que le sol est connu comme un écosystème complexe, dont la croissance des plantes est l’un des services fournis par le sol."
+          }
+        },
+        "plastics": {
+          "postive": {
+            "title": "<h3><strong>La polyvalence du plastique...</strong></h3>",
+            "text": {
+              "paragraph1": "Le plastique est indispensable dans notre société Il est solide, durable, bon marché et a donc des milliers d’applications.",
+              "paragraph2": "Sans le plastique, l’agriculture moderne, la médecine et la recherche scientifique ne seraient jamais aussi loin. De plus, grâce au plastique, nous pouvons conserver nos aliments plus longtemps et nous sommes en mesure de rendre nos maisons plus économes en énergie."
+            }
+          },
+          "negative": {
+            "title": "<h3><strong>... Cependant, cela a aussi des conséquences</strong></h3>",
+            "text": {
+              "paragraph1": "Pas l’utilisation fréquente, mais surtout l’abus de plastique a des conséquences. Les gens sont négligents avec cette matière première bon marché, ce qui la rend en grand nombre dans l’environnement. En raison de facteurs tels que la lumière UV et la pluie, les gros morceaux de plastique se décomposent en petits fragments que nous ne pouvons plus voir à l’œil nu, les soi-disant micro plastiques. Parce qu’ils sont si petits, il est également difficile de prédire quelles seront leurs conséquences sur l’environnement, les plantes, les animaux et, en fin de compte, les humains.",
+              "paragraph2": "La recherche sur les conséquences en est encore à ses balbutiements et comprend principalement de nombreuses hypothèses. L’un des objectifs de ce projet est donc d’attirer l’attention sur l’effet des micro plastiques sur la santé des sols et la croissance des plantes."
+            }
+          }
+        },
+        "solution": {
+          "title": "<strong>Les micro-organismes comme anges salvateurs?</strong>",
+          "text": {
+            "paragraph1": "Les micro-organismes sont déjà largement utilisés pour la biorestauration, l’élimination par voie naturelle de la contamination. L’un des exemples les plus connus est l’utilisation de bactéries pour aider à nettoyer la pollution par les hydrocarbures et les substances nocives en mer. L’idée que les micro-organismes peuvent donc aider à prévenir la pollution plastique n’est pas nouvelle. Des bactéries ont déjà été trouvées qui peuvent décomposer le plastique. Cependant, ceux-ci sont souvent destinés à des types de plastiques moins courants ou ne sont pas efficaces (par exemple, il faut beaucoup de temps avant qu’ils ne décomposent complètement le plastique).",
+            "paragraph2": "Grâce à la combinaison d’une grande campagne de criblage au Benelux (240 sols) et d’une technologie récente (sondage isotopique stable de l’ADN en combinaison avec des techniques de séquençage), le projet MiCoS recherchera spécifiquement des dégradateurs plastiques efficace"
+          }
+        }
+      }
+    },
+    "blog": {
+      "overview": {
+        "seoTitle": "MiCoS Blog",
+        "seoDescription": "Lisez nos histoires sur les micro plastiques",
+        "cards": {
+          "estimation": "Min à lire",
+          "new": "Nouveau poste"
+        },
+        "blog": "Blog",
+        "newsletter": "Newsletter",
+        "movie": "Vidéo",
+        "publication": "Publication",
+        "presentation": "Présentation",
+        "documentation": "Documentation",
+        "press": "Dans la presse",
+        "nothingfound": "Woops, on dirait que rien n'a été trouvé...  :(",
+        "searchbar": {
+          "placeholder": "Trouvez des articles de blog et des lettres d'information"
+        },
+        "poster": "Poster"
+      }
+    },
+    "aboutUs": {
+      "seoTitle": "Team",
+      "seoDescription": "Rencontrer l'équipe MiCoS",
+      "caroline": {
+        "name": "<strong>Prof. Caroline De Tender</strong>",
+        "profession": "<em>Bioingénieur et biotechnologue</em>",
+        "description": {
+          "paragraph1": "En tant que petite-fille issue d’une famille d’agriculteurs la santé des sols agricoles et des cultures qui y poussent sont proches à mon cœur. Ils sont la base de mes études en tant que bio ingénieur, de ma carrière ultérieure en tant que chercheur et de la rédaction du projet MiCoS. En tant que responsable de ce projet, je combine mon expertise dans la recherche sur les micro plastiques en mer, que j’ai acquise au cours de mon doctorat, avec mon expérience de biotechnologue travaillant sur les micro-organismes dans le sol et sur la plante.",
+          "paragraph2": "Pour moi, ce projet n’est pas seulement le début de mon groupe de recherche, mais met également la recherche des micro plastiques sur le terrain littéralement et figurativement sur la carte, rendue possible par la collaboration de mon groupe de recherche au sein de l’Université de Gand avec l’Institut de recherche sur l’agriculture, la pêche et l’alimentation (ILVO). Mon objectif est de réduire à terme l’afflux de micro plastiques dans l’environnement, en informant d’une part et en recherchant activement des micro-organismes dégradant les plastiques d’autre part."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/caroline-de-tender-83a06861/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Plus d'informations</a>"
+      },
+      "lisa": {
+        "name": "<strong>Dr. Lisa Joos</strong>",
+        "profession": "<em>Biologiste et biotechnologue</em>",
+        "description": {
+          "paragraph1": "Avec un doctorat à mon actif, dans lequel j’ai fait des recherches approfondies sur la santé des sols et les micro-organismes du sol dans les sols agricoles, je me suis passionné pour la complexité cachée sous nos pieds.",
+          "paragraph2": "En tant que postdoc sur le projet MiCoS, je m’efforce d’explorer davantage cette complexité, mais cette fois d’un point de vue micro plastique. Mon expérience approfondie me permet de contribuer à ce projet avec une formation scientifique, une expertise pratique sur le terrain et en laboratoire et une communication scientifique. Avec le reste de l’équipe MiCoS, nous veillerons à mieux comprendre la présence de micro plastiques dans nos sols agricoles."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/lisa-joos-30102020/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Plus d'informations</a>"
+      },
+      "benthe": {
+        "name": "<strong>Msc. Benthe Van Buyten</strong>",
+        "profession": "<em>Biochimiste et biotechnologue</em>",
+        "description": {
+          "paragraph1": "Récemment diplômée d'un master en biochimie et biotechnologie, j'ai développé une fascination pour la microbiologie et j'ai voulu approfondir mes connaissances sur la vie microbienne. Les projets combinant science et pertinence sociale m'ont intéressée tout au long de mes études.",
+          "paragraph2": "Le projet MiCoS combine les deux : microbiologie et orientation sociétale ! En tant que doctorant du projet MiCoS, je souhaite donc étudier la vie microbienne des sols et des plastiques. Je contribuerai également au développement d'une méthode d'extraction du plastique des sols. J'ai hâte de faire partie de cette équipe et d'avoir un impact positif sur la contamination des sols agricoles par les plastiques."
+        },
+        "cta": "<a href='https://www.linkedin.com/in/benthe-van-buyten-443a5026b/' style='text-decoration: underline; color: #e7653c;' target='_blank' rel='noreffer'>Plus d'informations</a>"
+      },
+      "jozefien": {
+        "name": "<strong>Msc. Jozefien Demeulenaere</strong>",
+        "profession": "<em>Biochimiste et biotechnologue</em>",
+        "description": {
+          "paragraph1": "Au cours de mon master en biochimie et biotechnologie, j'ai développé un profond intérêt pour la complexité des sols et leur rôle crucial dans la santé des plantes. Ma thèse de maîtrise m'a offert l'opportunité de constater directement comment la recherche scientifique peut contribuer à une agriculture plus durable. Cela a renforcé ma motivation à participer à des recherches ayant un impact sociétal, ce qui m'a finalement conduit au projet MiCoS.",
+          "paragraph2": "Dans le cadre du projet MiCoS, je peux combiner ma passion pour les plantes et les micro-organismes avec une recherche socialement pertinente, cette fois en me concentrant sur les microplastiques. En tant qu'étudiante en doctorat dans le cadre de ce projet, je me concentrerai sur les effets de la pollution par les microplastiques sur la santé des sols et des plantes, et je chercherai des micro-organismes capables de dégrader les plastiques."
+        }
+      },
+      "yade": {
+        "name": "<strong>Msc. Yade De Maesschalck</strong>",
+        "profession": "<em>Biochimiste et biotechnologue</em>",
+        "description": {
+          "paragraph1": "Au cours de mes études de biochimie et de biotechnologie à l'université de Gand, j'ai développé un intérêt pour la microbiologie et l'immense diversité des micro-organismes. Je m'intéresse tout particulièrement à la manière dont les micro-organismes peuvent contribuer à apporter des solutions aux problèmes de société.",
+          "paragraph2": "Le projet MiCoS m'offre l'occasion de combiner ces centres d'intérêt dans le cadre de recherches sur la dégradation des plastiques par les micro-organismes. En tant que doctorante, je me consacrerai à l'identification des micro-organismes et des enzymes impliqués dans la dégradation des plastiques, dans le but de mieux comprendre comment lutter biologiquement contre la pollution plastique."
+        }
+      }
+    }
+  }
+}

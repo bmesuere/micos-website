@@ -1,0 +1,47 @@
+---
+import plastics from "@/assets/classification-plastic.png";
+import groundDrill from "@/assets/grondboor.jpg";
+import banner from "@/assets/hero/project.jpg";
+import RichText from "@/components/RichText.astro";
+import TextImage from "@/components/TextImage.astro";
+import ContentPage from "@/layouts/ContentPage.astro";
+import { type Lang, languagePaths, useTranslations } from "@/lib/i18n";
+
+export const getStaticPaths = languagePaths;
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const paragraphs = (section: string) => [
+	t(`pages.project.content.${section}.text.paragraph1`),
+	t(`pages.project.content.${section}.text.paragraph2`),
+];
+---
+
+<ContentPage
+	lang={lang}
+	path="/project/"
+	title={t("pages.project.seoTitle")}
+	heading={t("pages.project.title")}
+	description={t("pages.project.seoDescription")}
+	image={banner}
+>
+	<TextImage image={groundDrill} side="right" size="big" title={t("pages.project.content.introduction.title")} text={paragraphs("introduction")} />
+	<div class="my-8 flex flex-col gap-4 md:my-12">
+		<RichText title={t("pages.project.content.soil.title")} text={paragraphs("soil")} />
+	</div>
+	<TextImage
+		image={plastics}
+		side="left"
+		size="normal"
+		text={[
+			t("pages.project.content.plastics.postive.title"),
+			...paragraphs("plastics.postive"),
+			t("pages.project.content.plastics.negative.title"),
+			...paragraphs("plastics.negative"),
+		]}
+	/>
+	<div class="my-8 flex flex-col gap-4 md:my-12">
+		<RichText title={t("pages.project.content.solution.title")} text={paragraphs("solution")} />
+	</div>
+</ContentPage>

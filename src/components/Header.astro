@@ -1,0 +1,99 @@
+---
+import { Image } from "astro:assets";
+import logo from "@/assets/logo.png";
+import MenuIcon from "@/assets/icons/menu.svg";
+import { LANGUAGES, type Lang, useTranslations } from "@/lib/i18n";
+import { url } from "@/lib/url";
+
+interface Props {
+	lang: Lang;
+	/** The path of this page without the language, such as "/blog/". */
+	path: string;
+	/** Where each language link goes. */
+	languageUrls: Record<Lang, string>;
+}
+
+const { lang, path, languageUrls } = Astro.props;
+const t = useTranslations(lang);
+
+const links = [
+	{ path: "/project/", label: t("navigation.project") },
+	{ path: "/about-us/", label: t("navigation.aboutUs") },
+	{ path: "/blog/", label: t("navigation.blogOverview") },
+];
+---
+
+<header
+	class="site-header group sticky top-0 z-50 flex h-20 items-center justify-between border-b border-slate-100 bg-white px-6 text-gray-900 antialiased lg:h-[100px] lg:border-none lg:bg-black/40 lg:px-[232px] lg:text-white lg:shadow-xl lg:data-scrolled:bg-white lg:data-scrolled:text-gray-900"
+>
+	<a href={url(`/${lang}/`)} class="shrink-0">
+		<Image src={logo} width={80} height={80} densities={[1, 2]} alt="MiCoS" loading="eager" class="size-15 lg:size-20" />
+	</a>
+
+	<nav class="flex items-center gap-3 lg:gap-0">
+		<button
+			type="button"
+			class="order-last text-slate-500 transition-colors hover:text-slate-300 lg:hidden"
+			popovertarget="site-menu"
+			aria-label={t("general.menu")}
+		>
+			<MenuIcon aria-hidden="true" />
+		</button>
+		<ul id="site-menu" class="site-menu" popover>
+			{
+				links.map((link) => (
+					<li class="border-t border-gray-200 first:border-t-0 lg:border-none">
+						<a
+							href={url(`/${lang}${link.path}`)}
+							aria-current={path === link.path ? "page" : path.startsWith(link.path) ? "true" : undefined}
+							class="block rounded-sm p-4 aria-[current]:font-semibold aria-[current]:text-accent-dark lg:p-2 lg:text-base lg:aria-[current]:border-b-4 lg:aria-[current]:border-accent-dark lg:aria-[current]:py-1 lg:aria-[current]:font-normal lg:aria-[current]:text-inherit"
+						>
+							{link.label}
+						</a>
+					</li>
+				))
+			}
+		</ul>
+
+		<button
+			type="button"
+			class="inline-flex items-center px-5 py-2.5 text-sm font-medium"
+			popovertarget="language-menu"
+			aria-label={`${t("general.language")}: ${lang.toUpperCase()}`}
+		>
+			{lang.toUpperCase()}
+			<svg class="ml-2.5 size-2.5" aria-hidden="true" fill="none" viewBox="0 0 10 6">
+				<path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"></path>
+			</svg>
+		</button>
+		<ul id="language-menu" class="language-menu py-2 text-sm text-gray-700" popover>
+			{
+				LANGUAGES.map((language) => (
+					<li>
+						<a href={languageUrls[language]} hreflang={language} lang={language} data-language={language} class="block px-4 py-2 hover:bg-gray-100">
+							{language.toUpperCase()}
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</nav>
+</header>
+
+<script>
+	const header = document.querySelector<HTMLElement>(".site-header")!;
+	const update = () => header.toggleAttribute("data-scrolled", window.scrollY > 0);
+	window.addEventListener("scroll", update, { passive: true });
+	update();
+
+	// Remember the chosen language for the next visit to micos.ugent.be.
+	for (const link of document.querySelectorAll<HTMLElement>("[data-language]")) {
+		link.addEventListener("click", () => {
+			try {
+				localStorage.setItem("language", link.dataset.language!);
+			} catch {
+				// Storage can be blocked. The link still works.
+			}
+		});
+	}
+</script>

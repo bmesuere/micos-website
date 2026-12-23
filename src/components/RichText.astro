@@ -1,0 +1,12 @@
+---
+/** Texts from the translation files. They may contain HTML, such as <strong> or a link. */
+const { title, text } = Astro.props as { title?: string; text: string[] };
+---
+
+{title && <h2 class="text-xl leading-relaxed lg:text-2xl" set:html={title} />}
+{
+	text.map((paragraph) =>
+		// A heading is not allowed inside a paragraph.
+		paragraph.startsWith("<h") ? <div class="leading-relaxed" set:html={paragraph} /> : <p class="leading-relaxed" set:html={paragraph} />,
+	)
+}

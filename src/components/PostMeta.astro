@@ -1,0 +1,28 @@
+---
+import CalendarIcon from "@/assets/icons/calender.svg";
+import ClockIcon from "@/assets/icons/clock.svg";
+import { type Lang, useTranslations } from "@/lib/i18n";
+import { TYPE_COLORS } from "@/lib/post-types";
+import type { Post } from "@/lib/posts";
+
+const { post } = Astro.props as { post: Post };
+const t = useTranslations(post.lang as Lang);
+
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+const [year, month, day] = post.data.date.split("-").map(Number);
+---
+
+<div class="flex flex-wrap items-center gap-3">
+	<time datetime={post.data.date} class="flex items-center gap-x-2">
+		<CalendarIcon aria-hidden="true" />
+		{day} {t(`general.months.${MONTHS[month - 1]}`)} {year}
+	</time>
+	|
+	<span class="flex items-center gap-x-2">
+		<ClockIcon aria-hidden="true" />
+		{post.readingTime} {t("pages.blog.overview.cards.estimation")}
+	</span>
+	<span class="rounded-lg px-5 py-1" style={`background-color: ${TYPE_COLORS[post.data.type]}`}>
+		{t(`pages.blog.overview.${post.data.type}`)}
+	</span>
+</div>

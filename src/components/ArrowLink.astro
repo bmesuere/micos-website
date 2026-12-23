@@ -1,0 +1,13 @@
+---
+import ArrowRight from "@/assets/icons/right-chevron.svg";
+
+const { href, class: className } = Astro.props as { href: string; class?: string };
+---
+
+<a
+	href={href}
+	class:list={["mt-5 flex items-center justify-center gap-2 rounded-2xl bg-accent px-10 py-5 font-semibold text-white sm:mt-10 sm:text-xl", className]}
+>
+	<slot />
+	<ArrowRight class="w-5" aria-hidden="true" />
+</a>

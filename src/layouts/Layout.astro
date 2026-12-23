@@ -1,0 +1,75 @@
+---
+import "@fontsource/poppins/latin-400.css";
+import "@fontsource/poppins/latin-400-italic.css";
+import "@fontsource/poppins/latin-500.css";
+import "@fontsource/poppins/latin-600.css";
+import "@fontsource/poppins/latin-700.css";
+import "@fontsource/poppins/latin-800.css";
+import "@/styles/global.css";
+import type { ImageMetadata } from "astro";
+import { getImage } from "astro:assets";
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import defaultShareImage from "@/assets/hero/home.jpg";
+import { LANGUAGES, type Lang } from "@/lib/i18n";
+import { url } from "@/lib/url";
+
+interface Props {
+	lang: Lang;
+	/** The path of this page without the language, such as "/blog/". */
+	path: string;
+	title: string;
+	description: string;
+	/** The languages this page exists in. */
+	languages?: readonly Lang[];
+	/** Where the menu sends you for a language this page does not exist in. */
+	fallbackPath?: string;
+	image?: ImageMetadata;
+	type?: "website" | "article";
+	noindex?: boolean;
+}
+
+const { lang, path, title, description, languages = LANGUAGES, fallbackPath = "/", image, type = "website", noindex = false } = Astro.props;
+
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const languageUrls = Object.fromEntries(
+	LANGUAGES.map((language) => [language, url(`/${language}${languages.includes(language) ? path : fallbackPath}`)]),
+) as Record<Lang, string>;
+const shareImage = await getImage({ src: image ?? defaultShareImage, width: 1200, format: "jpg" });
+---
+
+<!doctype html>
+<html lang={lang}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{`${title} | MiCoS`}</title>
+		<meta name="description" content={description} />
+		<link rel="icon" href={url("/favicon.ico")} />
+		{
+			noindex ? (
+				<meta name="robots" content="noindex" />
+			) : (
+				<>
+					<link rel="canonical" href={absolute(languageUrls[lang])} />
+					{languages.map((language) => (
+						<link rel="alternate" hreflang={language} href={absolute(languageUrls[language])} />
+					))}
+				</>
+			)
+		}
+		<meta property="og:site_name" content="MiCoS" />
+		<meta property="og:type" content={type} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={absolute(shareImage.src)} />
+		<meta name="twitter:card" content="summary_large_image" />
+	</head>
+	<body>
+		<Header lang={lang} path={path} languageUrls={languageUrls} />
+		<main class="overflow-x-clip bg-white text-slate-800">
+			<slot />
+		</main>
+		<Footer lang={lang} />
+	</body>
+</html>

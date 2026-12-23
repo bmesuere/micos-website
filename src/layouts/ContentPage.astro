@@ -1,0 +1,29 @@
+---
+import type { ImageMetadata } from "astro";
+import Container from "@/components/Container.astro";
+import PageHeader from "@/components/PageHeader.astro";
+import type { Lang } from "@/lib/i18n";
+import Layout from "./Layout.astro";
+
+interface Props {
+	lang: Lang;
+	path: string;
+	title: string;
+	heading: string;
+	description: string;
+	image: ImageMetadata;
+}
+
+const { heading, image, ...page } = Astro.props;
+---
+
+<Layout {...page}>
+	<PageHeader image={image}>
+		<h1 class="mt-32 text-4xl font-semibold text-white md:mt-0 md:text-3xl md:font-extrabold xl:text-6xl">{heading}</h1>
+	</PageHeader>
+	<Container padding="px-6 md:px-9 xl:px-14">
+		<div class="mx-auto w-full max-w-6xl">
+			<slot />
+		</div>
+	</Container>
+</Layout>

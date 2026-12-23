@@ -1,0 +1,63 @@
+---
+import CallIcon from "@/assets/icons/call.svg";
+import MailIcon from "@/assets/icons/mail.svg";
+import { EMAIL, NEWSLETTER_FORM_URL, PHONE } from "@/config";
+import { type Lang, useTranslations } from "@/lib/i18n";
+import Container from "./Container.astro";
+
+const { lang } = Astro.props as { lang: Lang };
+const t = useTranslations(lang);
+
+const buttonClass = "w-full rounded-lg bg-leaf px-2 py-2.5 text-center text-sm font-medium text-white hover:bg-leaf/80 sm:w-auto";
+---
+
+<footer>
+	<Container class="bg-[#FBFBFB]" padding="px-6 pt-8 pb-4 md:px-9 md:pt-9 md:pb-5 xl:px-14 xl:pt-14 xl:pb-7">
+		<div class="mx-auto flex w-full max-w-6xl flex-col gap-10">
+			<div class="flex flex-col justify-between gap-5 md:flex-row">
+				<div class="flex items-start gap-5">
+					<span>Contact:</span>
+					<div class="flex flex-col gap-2">
+						<div class="flex items-center gap-3">
+							<CallIcon aria-hidden="true" /> <a href={`tel:${PHONE.replace("(0)", "").replace(/ /g, "")}`}>{PHONE}</a>
+						</div>
+						<div class="flex items-center gap-3"><MailIcon aria-hidden="true" /> <a href={`mailto:${EMAIL}`}>{EMAIL}</a></div>
+					</div>
+				</div>
+				{
+					NEWSLETTER_FORM_URL ? (
+						<form method="post" action={NEWSLETTER_FORM_URL} target="_blank" class="flex flex-col items-start gap-5">
+							<label for="email" class="text-sm">
+								{t("footer.newsletter.signup")}
+							</label>
+							<div class="flex w-full flex-col gap-1 md:flex-row">
+								<input
+									type="email"
+									id="email"
+									name="EMAIL"
+									autocomplete="email"
+									placeholder={t("footer.newsletter.placeholder")}
+									class="mb-2 block w-full rounded-lg border border-gray-300 bg-white p-2.5 text-sm text-gray-900 md:mb-0 md:w-60"
+									required
+								/>
+								<button type="submit" class={buttonClass}>
+									{t("footer.newsletter.button")}
+								</button>
+							</div>
+						</form>
+					) : (
+						<div class="flex flex-col items-start gap-5">
+							<span class="text-sm">{t("footer.newsletter.signup")}</span>
+							<a href={`mailto:${EMAIL}?subject=${encodeURIComponent(t("footer.newsletter.mailSubject"))}`} class:list={[buttonClass, "sm:px-5"]}>
+								{t("footer.newsletter.mailButton")}
+							</a>
+						</div>
+					)
+				}
+			</div>
+			<div class="pt-5 text-sm">
+				© All rights reserved MiCoS {new Date().getFullYear()} / Website created by:{" "}<a class="underline" href="https://www.baryon.be">baryon.be</a>
+			</div>
+		</div>
+	</Container>
+</footer>

@@ -1,0 +1,44 @@
+---
+title: "Plastic fantastic: MiCoS praat erover op het MICRO-congres"
+description: "Een korte terugblik op 5 dagen plasticonderzoek van over de hele wereld."
+date: "2026-10-16"
+type: blog
+---
+
+<!-- Foto's in dit bericht: 7 in totaal. Intro 1, room talk Benthe 2, walking talk Lisa 1, walking talk Jozefien 2, poster Caroline 1. --> <h1 style="color:#C4431F;margin-bottom:4px;">Plastic fantastic: MiCoS praat erover op het MICRO-congres</h1> <p style="font-size:1.15em;color:#555555;margin-top:0;"><em>Een korte terugblik op 5 dagen plasticonderzoek over de hele wereld in Cádiz.</em></p> <div style="background:#FBE9E0;border-left:6px solid #C4431F;padding:14px 18px;margin:16px 0;"> Dit jaar stond het voltallige MiCoS-team op het MICRO2026 congres in Cádiz. We brachten een duidelijk verhaal over plastic in bodems, van het veld tot in het lab. Dat ging over <strong>hoeveel macroplastic er op landbouwvelden ligt en hoe we dat opvolgen</strong>, over <strong>wat plastic doet met planten</strong> en over <strong>welke bacteriën op plastic leven en het mogelijk kunnen afbreken</strong>. Tot slot ging het over <strong>hoe we microplastics in bodems het best opvolgen</strong>. Hieronder lees je per bijdrage wat er aan bod kwam. </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Waar ging het congres over?</h2>
+
+MICRO2026 vond plaats van 12 tot 16 oktober 2026 in Cádiz, Spanje. Het congres brengt onderzoekers samen die werken rond plasticvervuiling, van macro tot nano, met de nadruk op microplastics. Het wil onderzoek vlot toegankelijk maken en laten zien waar nog kennis ontbreekt. Ook wil het de samenwerking tussen onderzoekers versterken. Het publiek bestond vooral uit wetenschappers en beleidsmakers. Het MiCoS-team bracht er vier bijdragen: een room talk, twee walking talks en een poster.
+
+<!-- Foto 1 van 1: algemeen overzicht van het congres --> <div style="text-align:center;margin:16px 0;"> <img src="./NW2DV66.jpg" alt="Overzicht van MICRO2026" style="width:100%;max-width:560px;height:auto;border-radius:10px;"> </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Room talk: Benthe over "Waar microben plastic ontmoeten"</h2>
+
+Benthe bracht haar presentatie over plastic in de bodem waarop overheen de tijd micro-organismen groeien. Ze vormen een laagje op het plastic, de plastisfeer. In dat laagje leven mogelijk bacteriën die plastic kunnen afbreken.
+
+Benthe koos PE, PVC en PLA, omdat deze polymeren het meeste voorkomen in de MiCoS landbouwvelden. Ze volgde een jaar lang hoe het laagje groeit in twee verschillende landbouwbodems. Daarna zocht ze in kweekproeven bij 28 °C en 45 °C naar bacteriën die PE kunnen afbreken. Zo vond ze veelbelovende kandidaten, zoals Rhodococcus en Priestia. Die worden nu verder getest.
+
+<div style="background:#E6F0E3;border-left:6px solid #2F6B3A;padding:12px 16px;margin:16px 0;"> <strong>Wat is de plastisfeer?</strong> De plastisfeer is de gemeenschap van micro-organismen die op plastic leeft, zoals bacteriën en schimmels. Ze hechten zich vast aan het oppervlak en vormen er een laagje, een biofilm. Die gemeenschap is vaak anders samengesteld dan die in de bodem errond. Mogelijk zitten er bacteriën tussen die plastic kunnen afbreken. </div> <!-- Foto 1 van 2 en foto 2 van 2: Benthe, naast elkaar --> <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0;"> <img src="./x2J3P4c.jpg" alt="Benthe tijdens haar room talk" style="flex:1 1 320px;width:100%;max-width:460px;height:auto;border-radius:10px;"> <img src="./wQqWnXL.jpg" alt="Benthe bij haar room talk" style="flex:1 1 320px;width:100%;max-width:460px;height:auto;border-radius:10px;"> </div> <div style="background:#F5F5F5;border-radius:10px;padding:12px 16px;margin:16px 0;"> <strong>Wat is een walking talk?</strong> Bij een walking talk bespreek je je onderzoek met een kleine groep van 20 personen, in een interactieve discussie. Het verschil met een room talk: je presenteert niet voor een zaal, maar gaat in gesprek. </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Walking talk: Lisa over "Waar plastic terechtkomt"</h2>
+
+Bijna 90% van de studies over plasticvervuiling gaat over water en zee. Bodems krijgen veel minder aandacht, terwijl daar veel plastic kan blijven liggen. Binnen MiCoS bemonsterden we 240 landbouwvelden in de Benelux. Op elk veld verzamelden we al het zichtbare afval dat groter is dan 5 mm, langs een strook van zes meter breed.
+
+Met dat afval maakten we een indeling voor afval op land, met zeven hoofdgroepen. Plastic was de grootste groep, gevolgd door keramiek, metaal en glas. Waar landbouwfolie wordt gebruikt, vonden we ook meer plastic op het veld. Ook zwerfvuil had zijn bijdrage, zo laat dit werk zien dat we samen verantwoordelijk zijn voor plastic in landbouwbodems. Dat helpt om meer bewustzijn te creëren, landbouwpraktijken te verbeteren en beleid te sturen (Van Buyten et al., 2026).
+
+<!-- Foto 1 van 1: Lisa --> <div style="text-align:center;margin:16px 0;"> <img src="./GnlhfdT.jpg" alt="Lisa tijdens haar walking talk over macroplastic" style="width:100%;max-width:480px;height:auto;border-radius:10px;"> </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Walking talk: Jozefien over "Geplaagd door plastic"</h2>
+
+Microplastics worden steeds vaker gevonden in landbouwbodems. Wat ze met planten doen, is nog onduidelijk. Jozefien onderzocht dat op twee manieren.
+
+Eerst deed ze snelle proeven met tuinkers, met weinig tot veel microplastics (van 0,01% tot 1%). PVC had het sterkste effect: hoe meer PVC, hoe minder zaden ontkiemden en hoe korter de wortels. PE had een zwakker maar vergelijkbaar effect. PLA had eerder een positief effect. Daarna volgde een proef van drie maanden met tarwe in de kas, met hoeveelheden microplastics die we op de MiCoS-velden vonden. Ze volgde de groei van de tarwe en nam stalen van de bodem en de wortels om te zien hoe het microbioom reageert.
+
+<div style="background:#E6F0E3;border-left:6px solid #2F6B3A;padding:12px 16px;margin:16px 0;"> <strong>Wat betekent dit?</strong> Niet elk plastic werkt hetzelfde: PVC had het sterkste effect op tuinkers. </div> <!-- Foto 1 van 2 en foto 2 van 2: Jozefien, naast elkaar --> <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0;"> <img src="./XViiPOC.jpg" alt="Jozefien tijdens haar walking talk" style="flex:1 1 320px;width:100%;max-width:460px;height:auto;border-radius:10px;"> <img src="./IKZ2bSG.jpg" alt="Jozefien bij haar walking talk" style="flex:1 1 320px;width:100%;max-width:460px;height:auto;border-radius:10px;"> </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Poster: Caroline over "Bodemmonitoring: verder dan deeltjes tellen"</h2>
+
+Onderzoek naar microplastics in bodems is nog jong: de eerste studies verschenen pas in 2016. Caroline en haar collega's bekeken alle bodemstudies tot begin 2025. Hoeveel microplastics onderzoekers vinden, hangt sterk af van de kleinste deeltjesgrootte die ze meten en van het soort landgebruik.
+
+Deeltjes tellen is niet genoeg om risico's te beoordelen. Het effect hangt af van het soort plastic, de hoeveelheid, de grootte van de deeltjes, de bodem en de plant. Plastic kan ook chemische stoffen meedragen en een ondergrond zijn voor biofilms. Hun conclusie: als overheden plastic in bodems willen aanpakken, is systematische monitoring nodig om trends in tijd en ruimte te volgen. Die monitoring moet verder gaan dan deeltjes tellen (De Tender et al., 2026).
+
+<div style="background:#E6F0E3;border-left:6px solid #2F6B3A;padding:12px 16px;margin:16px 0;"> <strong>Wat betekent dit?</strong> Wie risico's wil beoordelen, moet meer meten dan deeltjes: ook chemische stoffen en biofilms. </div> <!-- Foto 1 van 1: het hele team bij de poster --> <div style="text-align:center;margin:16px 0;"> <img src="./I41grVh.jpg" alt="Het MiCoS-team bij de poster van Caroline" style="width:100%;max-width:520px;height:auto;border-radius:10px;"> </div> <h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Meer weten?</h2>
+
+Meer weten over een van de bijdragen? Mail ons via micos@ugent.be.
+
+<h2 style="color:#C4431F;border-bottom:3px solid #EC7F5B;padding-bottom:4px;">Referenties</h2>
+
+Van Buyten, B., Joos, L., Vrielinck, H., De Witte, B., De Tender, C. Macrolitter monitoring in terrestrial fields: from classification to source detection (2026). Onder review bij Microplastics and Nanoplastics. https://doi.org/10.21203/rs.3.rs-10666314/v1
+
+De Tender, C., Van Buyten, B., Joos, L. et al. Beyond counting: a perspective on advancing soil microplastic monitoring in terrestrial ecosystems for risk assessment. Micropl.&Nanopl. 6, 72 (2026). https://doi.org/10.1186/s43591-026-00214-4

@@ -1,0 +1,30 @@
+---
+import { Image } from "astro:assets";
+import notFound from "@/assets/notfound.jpg";
+import Layout from "@/layouts/Layout.astro";
+import { LANGUAGES, useTranslations } from "@/lib/i18n";
+import { url } from "@/lib/url";
+---
+
+<Layout lang="en" path="/" title="404" description="Page not found" noindex>
+	<div class="flex flex-col items-center justify-center gap-5 px-6 pb-14">
+		<figure class="relative max-w-3xl">
+			<Image src={notFound} alt="" widths={[640, 1200]} sizes="768px" loading="eager" />
+			<figcaption class="text-center text-xs italic">
+				<a href="https://www.freepik.com/free-vector/oops-404-error-with-broken-robot-concept-illustration_8030430.htm">Image by storyset</a> on Freepik
+			</figcaption>
+		</figure>
+		<h1 class="text-xl font-extrabold sm:text-5xl">404</h1>
+		<ul class="text-center text-lg">
+			{
+				LANGUAGES.map((lang) => (
+					<li lang={lang}>
+						<a href={url(`/${lang}/`)} class="text-accent underline">
+							{useTranslations(lang)("general.notFound")}
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</Layout>

@@ -1,0 +1,116 @@
+---
+import { Image } from "astro:assets";
+import banner from "@/assets/hero/blog.png";
+import fallbackImage from "@/assets/post-fallback.jpg";
+import PostMeta from "@/components/PostMeta.astro";
+import ContentPage from "@/layouts/ContentPage.astro";
+import { type Lang, languagePaths, useTranslations } from "@/lib/i18n";
+import { POST_TYPES, TYPE_COLORS } from "@/lib/post-types";
+import { getPosts } from "@/lib/posts";
+import { url } from "@/lib/url";
+
+export const getStaticPaths = languagePaths;
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const posts = (await getPosts()).filter((post) => post.lang === lang);
+const types = POST_TYPES.filter((type) => posts.some((post) => post.data.type === type));
+---
+
+<ContentPage
+	lang={lang}
+	path="/blog/"
+	title={t("pages.blog.overview.seoTitle")}
+	heading={t("navigation.blogOverview")}
+	description={t("pages.blog.overview.seoDescription")}
+	image={banner}
+>
+	<form id="filter" role="search" class="my-10 flex w-full flex-col gap-3">
+		<div class="relative">
+			<svg class="pointer-events-none absolute top-1/2 left-7 size-4 -translate-y-1/2 text-gray-500" aria-hidden="true" fill="none" viewBox="0 0 20 20">
+				<path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"></path>
+			</svg>
+			<input
+				type="search"
+				name="query"
+				aria-label={t("pages.blog.overview.searchbar.placeholder")}
+				placeholder={t("pages.blog.overview.searchbar.placeholder")}
+				class="block w-full rounded-full border border-gray-200 p-4 ps-16 text-sm text-gray-900"
+			/>
+		</div>
+		<div class="flex w-full flex-wrap justify-center gap-5">
+			{
+				types.map((type) => (
+					<label
+						class="cursor-pointer rounded-lg border border-(--type-color) px-5 py-1 text-gray-400 line-through has-checked:bg-(--type-color) has-checked:text-inherit has-checked:no-underline has-focus-visible:outline-2"
+						style={`--type-color: ${TYPE_COLORS[type]}`}
+					>
+						<input type="checkbox" name="type" value={type} checked class="sr-only" />
+						{t(`pages.blog.overview.${type}`)}
+					</label>
+				))
+			}
+		</div>
+	</form>
+
+	{/* On wide screens, the first post is shown larger than the others. */}
+	<ul id="posts" class="mb-12 flex w-full flex-wrap justify-between gap-x-16 gap-y-20">
+		{
+			posts.map((post, index) => (
+				<li
+					data-type={post.data.type}
+					data-title={post.data.title.toLowerCase()}
+					data-first={index === 0}
+					class="group w-full data-first:border-b-2 data-first:border-gray-300 data-first:pb-20 lg:w-[40%] lg:data-first:mb-12 lg:data-first:w-full lg:data-first:border-none lg:data-first:pb-0"
+				>
+					<a
+						href={url(`/${lang}/blog/${post.slug}/`)}
+						class="flex flex-col gap-y-5 lg:group-data-first:grid lg:group-data-first:min-h-[500px] lg:group-data-first:grid-cols-2 lg:group-data-first:gap-5"
+					>
+						<div class="flex flex-col gap-y-5 lg:group-data-first:order-last">
+							<span class="hidden text-accent-dark group-data-first:block lg:group-data-first:hidden">{t("pages.blog.overview.cards.new")}</span>
+							<h2 class="text-2xl font-semibold lg:group-data-first:text-3xl">{post.data.title}</h2>
+							<p>{post.data.description}</p>
+							<PostMeta post={post} />
+						</div>
+						<Image
+							src={post.banner ?? fallbackImage}
+							alt=""
+							widths={[480, 800, 1200]}
+							sizes="(min-width: 1024px) 576px, 100vw"
+							loading={index === 0 ? "eager" : "lazy"}
+							class="h-[250px] w-full object-cover lg:group-data-first:h-full"
+						/>
+					</a>
+				</li>
+			))
+		}
+	</ul>
+	<p id="nothing-found" class="p-10 text-center" role="status" hidden>{t("pages.blog.overview.nothingfound")}</p>
+</ContentPage>
+
+<script>
+	const form = document.querySelector<HTMLFormElement>("#filter")!;
+	const posts = [...document.querySelectorAll<HTMLElement>("#posts > li")];
+
+	const filter = () => {
+		const data = new FormData(form);
+		const types = data.getAll("type");
+		const query = String(data.get("query")).trim().toLowerCase();
+
+		for (const post of posts) {
+			const matchesQuery = query.length < 3 || post.dataset.title!.includes(query);
+			post.hidden = !matchesQuery || !types.includes(post.dataset.type!);
+		}
+
+		const first = posts.find((post) => !post.hidden);
+		for (const post of posts) post.toggleAttribute("data-first", post === first);
+		document.querySelector<HTMLElement>("#nothing-found")!.hidden = first !== undefined;
+	};
+
+	form.addEventListener("input", filter);
+	form.addEventListener("submit", (event) => event.preventDefault());
+	// Browsers can restore an earlier search when you go back to this page.
+	window.addEventListener("pageshow", filter);
+</script>

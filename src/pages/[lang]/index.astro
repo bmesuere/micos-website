@@ -1,0 +1,155 @@
+---
+import { Image } from "astro:assets";
+import benthe from "@/assets/team/benthe.jpg";
+import caroline from "@/assets/team/caroline.jpg";
+import jozefien from "@/assets/team/jozefien.jpg";
+import lisa from "@/assets/team/lisa.jpg";
+import yade from "@/assets/team/yade.jpg";
+import step1 from "@/assets/steps/micos-project-01.png";
+import step2 from "@/assets/steps/micos-project-02.png";
+import step3 from "@/assets/steps/micos-project-03.png";
+import erc from "@/assets/partners/ERC.png";
+import ilvo from "@/assets/partners/ILVO.png";
+import micos from "@/assets/partners/Micos.png";
+import nioo from "@/assets/partners/NIOO.jpg";
+import ugent from "@/assets/partners/U-Gent-445px.png";
+import ugentLM from "@/assets/partners/U-Gent-LM-U-Gent.png";
+import aboutImage from "@/assets/hero/team.jpg";
+import banner from "@/assets/hero/home.jpg";
+import fundingImage from "@/assets/hero/funding.png";
+import LinkedIn from "@/assets/icons/linkedin.svg";
+import Swirl from "@/assets/icons/swirl.svg";
+import ArrowLink from "@/components/ArrowLink.astro";
+import Container from "@/components/Container.astro";
+import Layout from "@/layouts/Layout.astro";
+import { type Lang, languagePaths, useTranslations } from "@/lib/i18n";
+import { url } from "@/lib/url";
+
+export const getStaticPaths = languagePaths;
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const steps = [
+	{ id: "step1", image: step1 },
+	{ id: "step2", image: step2 },
+	{ id: "step3", image: step3 },
+];
+
+const team = [
+	{ id: "caroline", image: caroline, linkedIn: "https://www.linkedin.com/in/caroline-de-tender-83a06861/" },
+	{ id: "lisa", image: lisa, linkedIn: "https://www.linkedin.com/in/lisa-joos-30102020/" },
+	{ id: "benthe", image: benthe, linkedIn: "https://www.linkedin.com/in/benthe-van-buyten-443a5026b/" },
+	{ id: "jozefien", image: jozefien },
+	{ id: "yade", image: yade },
+];
+
+const partners = [
+	{ name: "MiCoS", image: micos },
+	{ name: "Ghent University", image: ugent },
+	{ name: "LM-UGent", image: ugentLM },
+	{ name: "ILVO", image: ilvo },
+	{ name: "ERC", image: erc },
+	{ name: "NIOO", image: nioo },
+];
+---
+
+<Layout lang={lang} path="/" title={t("pages.home.seoTitle")} description={t("pages.home.seoDescription")}>
+	{/* Banner */}
+	<div class="relative h-[750px] w-full overflow-hidden md:h-[1000px] lg:-mt-[100px] lg:h-[1100px]">
+		<Image
+			src={banner}
+			alt=""
+			widths={[640, 1024, 1600, 2000]}
+			sizes="100vw"
+			loading="eager"
+			fetchpriority="high"
+			class="absolute inset-0 h-full w-full object-cover object-center lg:h-[1000px]"
+		/>
+		<div class="relative flex h-full flex-col justify-start gap-4 p-5 text-white sm:ml-20 sm:w-2/3 md:justify-center lg:ml-44 lg:w-[740px] lg:pt-[100px]">
+			<Swirl class="h-24 w-32" aria-hidden="true" />
+			<h1 class="flex w-full flex-col gap-3 text-3xl font-bold text-white sm:text-4xl lg:text-6xl">
+				<span>{t("pages.home.headerTitle.part1")}</span>
+				<span>{t("pages.home.headerTitle.part2")}</span>
+				<span>{t("pages.home.headerTitle.part3")}</span>
+			</h1>
+			<ArrowLink href={url(`/${lang}/project/`)} class="w-full sm:w-1/2 lg:w-2/3">{t("pages.home.signup")}</ArrowLink>
+		</div>
+	</div>
+
+	{/* Project */}
+	<Container class="lg:mt-10" contentClass="items-center justify-center" padding="px-6 pt-8 md:px-9 md:pt-9 xl:px-14 xl:pt-14">
+		<h2 class="mb-10 p-10 text-center text-4xl font-bold sm:text-6xl">{t("pages.home.projects.title")}</h2>
+		<div class="mt-10 flex flex-col items-center justify-center xl:flex-row 2xl:w-3/4">
+			{
+				steps.map(({ id, image }) => (
+					<div class="w-full py-10 text-center xl:py-0 xl:text-left">
+						<Image src={image} width={500} densities={[1, 2]} alt="" class="m-auto mt-10 px-10 lg:mt-0 lg:px-0" />
+						<h3 class="px-5 pt-14 pb-3 font-semibold sm:text-xl lg:mt-10 lg:text-2xl xl:pt-3">{t(`pages.home.projects.steps.${id}.title`)}</h3>
+						<p class="px-5 xl:min-h-[150px]">{t(`pages.home.projects.steps.${id}.text`)}</p>
+					</div>
+				))
+			}
+		</div>
+		<div class="mt-10 flex w-4/5 flex-col items-center justify-center gap-3 text-center font-semibold">
+			<p class="text-2xl">{t("pages.home.projects.cta.text")}</p>
+			<ArrowLink href={url(`/${lang}/project/`)}>{t("pages.home.projects.cta.button")}</ArrowLink>
+		</div>
+	</Container>
+
+	{/* About us */}
+	<div class="mt-64 flex flex-col items-center justify-center">
+		<div class="relative flex min-h-[750px] w-full flex-col items-center justify-start overflow-hidden pt-20 pb-64">
+			<Image src={aboutImage} alt="" widths={[640, 1024, 1600, 2000]} sizes="100vw" class="absolute inset-0 h-full w-full object-cover object-center" />
+			<h2 class="relative p-10 pt-7 text-center text-4xl font-bold text-white sm:text-6xl">{t("pages.home.aboutUs.title")}</h2>
+			<p class="relative w-full bg-white/75 p-10 pt-3 pb-2 text-center leading-relaxed md:pb-10 lg:w-3/4 lg:pt-10 lg:text-2xl lg:leading-8 2xl:w-[40%]">
+				{t("pages.home.aboutUs.subtitle")}
+			</p>
+		</div>
+		<div class="relative -mt-64 w-[90%] bg-white lg:w-2/3">
+			<Container padding="px-6 pt-8 md:px-9 md:pt-9 xl:px-14 xl:pt-14 pb-10">
+				<h3 class="mx-auto mb-10 px-10 pt-10 text-2xl font-bold">{t("pages.home.aboutUs.team.title")}</h3>
+				<div class="flex w-full flex-col items-start justify-center gap-3 xl:flex-row xl:flex-wrap xl:gap-y-14 xl:pb-3">
+					{
+						team.map(({ id, image, linkedIn }) => (
+							<div class="w-full py-10 xl:w-[31%] xl:py-0">
+								<Image
+									src={image}
+									width={500}
+									densities={[1, 2]}
+									alt={t(`pages.home.aboutUs.team.${id}.name`)}
+									class="m-auto mt-10 px-10 lg:mt-0 lg:px-0"
+								/>
+								<div class="flex flex-col gap-3 px-5 pt-7 lg:mt-10">
+									<h4 class="text-xl font-semibold">{t(`pages.home.aboutUs.team.${id}.name`)}</h4>
+									<span>{t(`pages.home.aboutUs.team.${id}.profession`)}</span>
+									<p class="italic">"{t(`pages.home.aboutUs.team.${id}.description`)}"</p>
+									{linkedIn && (
+										<a href={linkedIn} class="flex gap-2 text-accent underline" target="_blank" rel="noreferrer">
+											{t("pages.home.aboutUs.team.cta")}
+											<LinkedIn aria-hidden="true" />
+										</a>
+									)}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</Container>
+		</div>
+	</div>
+
+	{/* Funding */}
+	<div class="relative flex min-h-[1000px] w-full flex-col items-center justify-start overflow-hidden pt-20">
+		<Image src={fundingImage} alt="" widths={[640, 1024, 1440]} sizes="100vw" class="absolute inset-0 h-full w-full object-cover object-left-top" />
+		<h2 class="relative mb-10 p-10 text-4xl leading-3 font-bold sm:text-6xl">{t("pages.home.funding.title")}</h2>
+		<p class="relative w-full bg-white/85 p-10 pt-3 text-center leading-relaxed lg:pt-10 lg:text-[1.25rem] xl:w-1/2">{t("pages.home.funding.subtitle")}</p>
+	</div>
+
+	{/* Partners */}
+	<Container>
+		<div class="flex w-full flex-col items-center justify-center gap-12 lg:flex-row">
+			{partners.map(({ name, image }) => <Image src={image} alt={name} width={175} densities={[1, 2]} />)}
+		</div>
+	</Container>
+</Layout>

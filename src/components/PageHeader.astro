@@ -1,0 +1,30 @@
+---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+const { image } = Astro.props as { image?: ImageMetadata };
+---
+
+<div class="relative w-full overflow-hidden bg-leaf lg:-mt-[100px]">
+	{
+		image && (
+			<>
+				<Image
+					src={image}
+					alt=""
+					widths={[640, 1024, 1600, 2000]}
+					sizes="100vw"
+					loading="eager"
+					fetchpriority="high"
+					class="absolute inset-0 h-full w-full object-cover object-center"
+				/>
+				<div class="absolute inset-0 bg-black opacity-10" />
+			</>
+		)
+	}
+	<div class="relative flex min-h-[18rem] w-full flex-col justify-start px-6 py-8 md:justify-center md:px-9 md:py-9 lg:min-h-[22rem] xl:p-14">
+		<div class="mx-auto flex w-full max-w-6xl flex-col items-start gap-5 pt-20 md:h-[350px] md:pt-24">
+			<slot />
+		</div>
+	</div>
+</div>

@@ -1,0 +1,45 @@
+---
+import banner from "@/assets/hero/team.jpg";
+import benthe from "@/assets/team/benthe.jpg";
+import caroline from "@/assets/team/caroline.jpg";
+import jozefien from "@/assets/team/jozefien.jpg";
+import lisa from "@/assets/team/lisa.jpg";
+import yade from "@/assets/team/yade.jpg";
+import TextImage from "@/components/TextImage.astro";
+import ContentPage from "@/layouts/ContentPage.astro";
+import { type Lang, languagePaths, useTranslations } from "@/lib/i18n";
+
+export const getStaticPaths = languagePaths;
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+
+const team = [
+	{ id: "caroline", image: caroline, fields: ["profession", "description.paragraph1", "description.paragraph2", "cta"] },
+	{ id: "lisa", image: lisa, fields: ["profession", "description.paragraph1", "description.paragraph2", "cta"] },
+	{ id: "benthe", image: benthe, fields: ["profession", "description.paragraph1", "description.paragraph2", "cta"] },
+	{ id: "jozefien", image: jozefien, fields: ["profession", "description.paragraph1", "description.paragraph2"] },
+	{ id: "yade", image: yade, fields: ["profession", "description.paragraph1", "description.paragraph2"] },
+];
+---
+
+<ContentPage
+	lang={lang}
+	path="/about-us/"
+	title={t("pages.aboutUs.seoTitle")}
+	heading={t("navigation.aboutUs")}
+	description={t("pages.aboutUs.seoDescription")}
+	image={banner}
+>
+	{
+		team.map(({ id, image, fields }) => (
+			<TextImage
+				image={image}
+				side="left"
+				size="small"
+				title={t(`pages.aboutUs.${id}.name`)}
+				text={fields.map((field) => t(`pages.aboutUs.${id}.${field}`))}
+			/>
+		))
+	}
+</ContentPage>
